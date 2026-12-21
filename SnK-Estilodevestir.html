@@ -165,7 +165,7 @@ const P=[
 {t:"Alur Pemesanan",b:[
 "Pilih item dari katalog, lalu hubungi admin WhatsApp untuk mengecek ketersediaan tanggal.",
 "Setelah admin menginformasikan item tersedia, segera isi formulir sewa dengan data yang lengkap dan benar: nama sesuai KTP, foto KTP, alamat lengkap, dan nomor WhatsApp aktif.",
-"Total biaya sewa, deposit, dan informasi pembayaran tercantum di formulir sewa. Kirim bukti transfer yang valid melalui WhatsApp resmi Estilodevestir, dengan nama penyewa sesuai data identitas.",
+"Total biaya sewa, deposit, dan informasi pembayaran tercantum di formulir sewa. Kirim bukti transfer yang valid melalui WhatsApp resmi Estilodevestir. Pembayaran boleh dari rekening pihak lain, namun refund deposit hanya dikirim ke rekening atas nama penyewa.",
 "Estilodevestir tidak menggunakan sistem keep. Booking hanya terkonfirmasi setelah dana diterima di rekening Estilodevestir dan dikonfirmasi admin (first paid, first served), bukan berdasarkan screenshot bukti transfer. Informasi ketersediaan dari admin tidak mengunci item. Selama pembayaran belum diterima, item dapat disewakan kepada penyewa lain yang membayar lebih dahulu.",
 "Untuk sewa di hari H, mohon menunggu ±30 menit untuk proses packing setelah pembayaran selesai dan dikonfirmasi oleh admin WhatsApp. Pesanan hari H hanya dapat diproses selama jam layanan admin (sampai pukul 17.00 WIB).",
 "Estilodevestir tidak menyediakan layanan fitting. Pastikan ukuran sudah sesuai dengan detail ukuran di katalog sebelum membayar, dan tanyakan ke admin jika ragu.",
@@ -195,11 +195,13 @@ const P=[
 "Biaya sewa yang telah dibayarkan tidak dapat dialihkan ke tanggal atau produk lain."]},
 
 {t:"Deposit",b:[
-["Setiap penyewa wajib membayar deposit:",["Estilodevestir & EDVeryday : Rp 100.000,- per item","EDVLUXE : Rp 100.000,- s/d Rp 300.000,- per item, sesuai jenis dan nilai produk"]],
+["Setiap penyewa wajib membayar deposit:",["Estilodevestir & EDVeryday : Rp 100.000,- per item","EDVLUXE : Rp 200.000,- per item"]],
 "Deposit dikembalikan 100% apabila produk diterima kembali dalam kondisi baik, lengkap, tepat waktu, dan lolos QC.",
 "Refund deposit dilakukan setiap hari Rabu, setelah produk diterima dan proses QC selesai. Produk yang dikembalikan pada hari Rabu akan diproses refund depositnya pada hari Rabu minggu berikutnya.",
 "Refund deposit hanya dikirim ke rekening atas nama penyewa sesuai formulir sewa, dan tidak dapat dialihkan ke rekening pihak lain.",
-"Deposit dapat dipotong sebagian atau dinyatakan hangus apabila terdapat noda, bekas makeup/parfum, kerusakan, atribut yang hilang, keterlambatan pengembalian, atau pelanggaran Syarat & Ketentuan lainnya."]},
+"Deposit dapat dipotong sebagian atau dinyatakan hangus apabila terdapat noda, bekas makeup/parfum, kerusakan, atribut yang hilang, atau pelanggaran Syarat & Ketentuan lainnya.",
+"Deposit tidak dapat digunakan untuk membayar biaya extra day maupun denda keterlambatan. Keduanya wajib dibayar terpisah paling lambat 2x24 jam sejak ditagih.",
+"Biaya perbaikan dan ganti rugi dipotong dari deposit. Jika melebihi nilai deposit, kekurangannya wajib dibayar sesuai bab Kerusakan & Kehilangan."]},
 
 {t:"Pengiriman",b:[
 "Pengiriman dilakukan melalui GoSend / Grab Express (instant) atau ekspedisi Next Day. Pengiriman Same Day tidak disarankan untuk jadwal yang ketat, dan risikonya sepenuhnya ditanggung penyewa.",
@@ -241,7 +243,7 @@ const P=[
 {t:"Kerusakan & Kehilangan",b:[
 "Selama periode sewa, risiko noda, robek, rusak, hilang, atau perubahan bentuk menjadi tanggung jawab penuh penyewa, baik disengaja maupun tidak.",
 ["Ganti rugi ditentukan berdasarkan hasil QC:",["<b>Kerusakan minor</b> (noda ringan, benang lepas, kancing lepas, dll): deposit dipotong sebagian + biaya perbaikan sesuai kondisi.","<b>Kerusakan berat / fatal</b> (sobek besar, noda permanen, struktur rusak): membayar hingga 10x harga sewa, atau mengganti dengan produk yang sama persis.","<b>Produk hilang</b>: membayar 10x harga sewa."]],
-"Ganti rugi wajib dibayar lunas, tidak dapat dicicil, paling lambat 7x24 jam setelah masa sewa berakhir.",
+"Ganti rugi wajib dibayar lunas, tidak dapat dicicil, paling lambat 7x24 jam sejak hasil QC diinformasikan.",
 "Hasil QC diinformasikan kepada penyewa maksimal 2x24 jam setelah produk diterima kembali oleh Estilodevestir.",
 "Penentuan tingkat kerusakan berdasarkan hasil QC Estilodevestir dan didukung dokumentasi foto/video."]},
 
@@ -271,6 +273,7 @@ const P=[
 {t:"Sanksi & Blacklist",b:[
 ["Estilodevestir berhak memberikan sanksi atas pelanggaran, termasuk namun tidak terbatas pada:",["Keterlambatan pengembalian tanpa konfirmasi","Kerusakan produk di luar pemakaian wajar","Kehilangan item atau atribut","Klaim sepihak yang tidak sesuai dokumentasi QC","Penukaran, penggantian, atau manipulasi produk","Sikap tidak kooperatif atau itikad tidak baik"]],
 ["Sanksi yang dapat diberikan:",["Pemotongan sebagian atau seluruh deposit","Penagihan biaya penggantian sesuai nilai produk","Denda tambahan sesuai ketentuan","Penolakan pemesanan di masa mendatang","Blacklist permanen dari seluruh layanan Estilodevestir"]],
+"Apabila biaya extra day, denda keterlambatan, atau ganti rugi tidak dibayar sesuai batas waktu, deposit dinyatakan hangus dan penyewa masuk daftar blacklist, tanpa menghapus kewajiban membayar sisa tagihan.",
 "Penyewa yang masuk daftar blacklist tidak dapat memesan kembali, baik atas nama pribadi, atas nama orang lain, maupun melalui pihak ketiga."]},
 
 {t:"Ketentuan Hukum & Penutup",b:[
